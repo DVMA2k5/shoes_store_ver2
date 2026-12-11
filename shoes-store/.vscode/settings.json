@@ -1,0 +1,8 @@
+{
+    "java.configuration.updateBuildConfiguration": "interactive",
+    "java.debug.settings.onBuildFailureProceed": true,
+    "java.debug.settings.vmArgs": "--enable-native-access=ALL-UNNAMED",
+    "java.test.config": {
+        "vmArgs": ["--enable-native-access=ALL-UNNAMED"]
+    }
+}

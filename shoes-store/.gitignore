@@ -1,0 +1,7 @@
+/bin/
+/target/
+# DLL xác thực Windows được chương trình tự chép ra khi chạy
+/mssql-jdbc_auth-*.dll
+# ảnh sản phẩm người dùng tự thêm và file cấu hình riêng từng máy
+/data/
+/database.properties

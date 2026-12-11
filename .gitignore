@@ -1,0 +1,4 @@
+# Thư mục phiên bản cũ (đang chờ chuyển ra ngoài)
+/clothing-sales-manager-main/
+# DLL xác thực SQL Server được chương trình tự chép ra khi chạy
+mssql-jdbc_auth-*.dll
